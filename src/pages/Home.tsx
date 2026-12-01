@@ -13,7 +13,7 @@ function Home() {
         </div>
         <div>
           <h1>Mykhailo Dorokhov</h1>
-          <h2>Product Engineering Leader &amp; Applied Researcher</h2>
+          <h2>Product Engineering / Leadership / Applied AI Research</h2>
         </div>
       </section>
 
@@ -92,16 +92,17 @@ function Home() {
             Computer Science courses. AITA turns a course into a knowledge graph, finds 
             the edge of each learner's understanding, and guides them through new material 
             using validated instructional strategies, adapting to their mastery, pace and 
-            preferences. I also give lectures on SaaS business and marketing in the AI era 
-            to business and economics students.
+            preferences. I also give lectures on SaaS product management, customer
+            relationship systems and marketing in the AI era to business administration students.
           </p>
           <p>
             At <b>Pipedrive</b>, reporting directly to C-level executives, I led the{" "}
-            <i>Customer Quality of Life</i> and <i>Agentic PDLC</i> initiatives, part of the
-            company's transformation into an <i>AI-first</i> company. As an <b>engineering
+            <i>Customer Quality of Life</i> and <i>Agentic end-to-end PDLC</i> initiatives, as a part of the
+            company's <i>AI-first</i> transformation. As an early-careers <b>engineering
             manager</b>, at peak I led 12 people across 5 parallel projects and
             built an <b>early-careers ecosystem</b> from scratch, that acted as a <i>mini
-            innovation lab</i> and brought in <i>every fourth engineer</i> in the company.
+            innovation lab</i> (shipped 1 customer-facing feature, 6 internal tools, 9 research works)
+            and brought in <i>every fourth engineer</i> in the company.
           </p>
           <p>
             In my free time, I enjoy yoga, biking and badminton, 

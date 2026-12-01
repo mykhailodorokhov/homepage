@@ -27,7 +27,7 @@ function CV() {
                         </div>
                         <div className="column">
                             <p><b>Native</b><br />Ukrainian</p>
-                            <p><b>Native</b><br />Russian</p>
+                            <p><b>C2</b><br />Russian</p>
                         </div>
                     </div>
                 </div>
@@ -56,22 +56,20 @@ function CV() {
                     <h3>🧰 What I bring</h3>
                     <ul className="about-list">
                         <li>
-                            - <b>Software engineering:</b> TypeScript, Node.js, Python, C# and SQL, with production
-                            backend and migration work experience.
+                            - <b>Engineering management:</b> led up to 12 engineers (interns and seniors) across
+                            5 parallel projects, from idea to delivery; coached the team and set technical and
+                            product direction.
                         </li>
                         <li>
-                            - <b>AI engineering:</b> RAG, multi-turn agents and evals I build at uni. Claude Tag and
-                            setting up AI-first processes in industry. I use AI coding tools like Claude Code and Pi daily.
+                            - <b>Applied research:</b> I tackle non-trivial open-ended problems with <i>research</i> depth
+                            at <i>industry</i> speed.
                         </li>
                         <li>
-                            - <b>Applied research:</b> solving non-trivial problems. I do my PhD at the University of
-                            Tartu's Institute of Computer Science, building an agentic, adaptive AI learning assistant.
+                            - <b>AI engineering:</b> agent harness (agent loop, tool calling, state management), RAG,
+                            evals, Claude Code and Pi.
                         </li>
                         <li>
-                            - <b>People and project leadership:</b> led up to 12 people and five projects in parallel,
-                            ran 1-on-1s, and looked after both delivery and team health. I ran 120+ interviews,
-                            45+ engineers were hired through programmes I built, and I was part of the Tartu office
-                            leadership team.
+                            - <b>Software engineering:</b> TypeScript/JavaScript (NodeJS), Python, SQL, Redis.
                         </li>
                         <li>
                             - <b>Public speaking and comms:</b> TEDx host, guest lecturer, and organiser of many events
@@ -88,7 +86,7 @@ function CV() {
                 <div className="content-row">
                     <div className="column">
                         <p>
-                            PhD candidate<br />
+                            AI researcher (PhD candidate)<br />
                             <b>University of Tartu</b><br />
                             2025 - ...
                         </p>
@@ -117,8 +115,8 @@ function CV() {
                     </div>
                     <div className="column">
                         <p>
-                            <b>2026:</b> Reporting directly to the CPTO, I lead the <b>agentic end-to-end PDLC
-                            initiative</b>, where we created <b>AI workflows for a product engineering team</b>:
+                            <b>2026:</b> Reporting directly to the CPTO, I led the <b>agentic end-to-end PDLC
+                            initiative</b>, where we created <b>agentic AI workflow for a product engineering team</b>:
                             agents <i>surfacing customer signals</i>, maintaining <i>a live backlog</i> ranked by
                             ARR-at-risk, <i>triaging incoming issues, creating PRD</i> and <i>then PRs</i> for review
                         </p>
@@ -172,7 +170,7 @@ function CV() {
                                 buddy-program
                             </ExternalLink>
                             <br />
-                            Technical stack: <b>JavaScript/koa.js; TypeScript/fastify, MySQL, knex.js, Redis</b>
+                            Technical stack: <b>JavaScript/koa.js; TypeScript/fastify, MySQL, AWS, Redis</b>
                         </p>
                     </div>
                 </div>
